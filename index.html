@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Haroon Jewellers Topi — Pure Gold &amp; Bridal Jewellery</title>
+  <meta name="description" content="Haroon Jewellers, Raja Bazar, Karam Khan Market, Topi — Pure Gold Necklaces, Bridal Sets, Rings, Bangles, Jhumkas & Custom Jewellery." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Noto+Nastaliq+Urdu:wght@400;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero-inner">
+      <div>
+        <div class="brand-pill">
+          <span class="diamond">◆</span>
+          <span id="shop-subtitle">Pure Gold &amp; Bridal Jewellery</span>
+        </div>
+        <h1 class="brand-title" id="shop-name">HAROON JEWELLERS</h1>
+        <div class="brand-urdu urdu-text" id="shop-urdu-name">ہارون جویلرز ٹوپی</div>
+
+        <div class="hero-meta">
+          <span class="hero-loc-chip" id="shop-address-short">📍 Raja Bazar, Karam Khan Market, Topi</span>
+          <span class="hero-loc-chip" id="shop-badge">Pure Gold • Trusted Craft</span>
+        </div>
+
+        <div class="hero-actions">
+          <a id="hero-wa-btn" class="btn-gold-solid" href="https://wa.me/923159099155" target="_blank" rel="noopener noreferrer">
+            WhatsApp: 0315-9099155
+          </a>
+          <a id="hero-call-btn" class="btn-outline-light" href="tel:03159099155">
+            Call Showroom
+          </a>
+          <a id="hero-group-btn" class="btn-outline-light" href="https://chat.whatsapp.com/Fv3sSDglR6y9eg46laFLc6" target="_blank" rel="noopener noreferrer">
+            Join Gold Updates Group
+          </a>
+        </div>
+      </div>
+
+      <div class="showroom-frame">
+        <img src="assets/brand/2852589935112608.jpg" alt="Haroon Jewellers Showroom — Raja Bazar, Karam Khan Market, Topi" />
+        <div class="showroom-caption">
+          <span>Showroom • Raja Bazar, Topi</span>
+          <span id="shop-ig">@haroonjewellerstopi</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="container urdu-banner-wrap">
+    <div class="urdu-banner">
+      <span class="spark">◆</span>
+      <span class="urdu-text" id="shop-urdu-tagline">خالص سونا، معیاری جیولری • ہمیشہ آپ کے اعتماد کے ساتھ</span>
+      <span class="spark">◆</span>
+    </div>
+  </div>
+
+  <main class="container">
+    <div class="toolbar">
+      <div class="filter-tabs" id="filter-tabs" role="tablist" aria-label="Jewellery Categories"></div>
+      <div class="search-wrap">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input id="search-input" class="search-input" type="search" placeholder="Search ring, necklace, bangles, weight..." aria-label="Search jewellery" />
+      </div>
+    </div>
+
+    <div class="hint-bar">
+      <span>Select any piece to inspect full photo, purity, weight &amp; inquire on WhatsApp.</span>
+      <span id="item-count"></span>
+    </div>
+
+    <section id="featured-section" class="featured-grid"></section>
+
+    <div id="catalog-divider" class="section-divider">
+      <div class="divider-line"></div>
+      <div class="divider-pill">✦ Fine Gold &amp; Bridal Collection ✦</div>
+      <div class="divider-line"></div>
+    </div>
+
+    <section id="items-section" class="items-grid"></section>
+    <div id="empty-state" class="empty-state" style="display:none;">No matching jewellery pieces found. Try another search or category.</div>
+
+    <section class="guarantee-bar">
+      <span class="guarantee-badge" id="shop-guarantee-en">Always With Your Trust • Custom Bridal Orders</span>
+      <div class="guarantee-urdu">
+        <span class="urdu-text" id="shop-guarantee-ur">پکا تولہ • جدید اور روایتی ڈیزائن • آرڈر پر بھی جیولری تیار کی جاتی ہے</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-card">
+          <div class="footer-label">Contact &amp; WhatsApp Orders</div>
+          <a id="footer-phone-link" class="footer-phone" href="tel:03159099155">
+            <span>📞</span>
+            <span id="footer-phone">0315-9099155</span>
+          </a>
+          <div class="footer-links">
+            <a id="footer-wa-link" class="footer-link-pill" href="https://wa.me/923159099155" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+            <a id="footer-group-link" class="footer-link-pill" href="https://chat.whatsapp.com/Fv3sSDglR6y9eg46laFLc6" target="_blank" rel="noopener noreferrer">WhatsApp Rate Group</a>
+          </div>
+        </div>
+
+        <div class="footer-card">
+          <div class="footer-label">Showroom Address</div>
+          <div class="footer-addr" id="footer-address">Raja Bazar, Karam Khan Market, Topi, Swabi</div>
+          <div class="footer-addr urdu-text" id="footer-address-urdu">راجہ بازار، کرم خان مارکیٹ، ٹوپی</div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>Haroon Jewellers Topi — Pure Gold &amp; Bridal Jewellery</div>
+        <div id="footer-ig">Instagram: @haroonjewellerstopi</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JEWELLERY ITEM MODAL -->
+  <div id="item-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <div class="modal-category" id="modal-category"></div>
+          <h2 class="modal-title" id="modal-title"></h2>
+          <div class="modal-urdu urdu-text" id="modal-urdu-title"></div>
+        </div>
+        <button class="close-btn" id="modal-close" type="button" aria-label="Close item details">×</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-image-box">
+          <img id="modal-img" src="" alt="" />
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-box highlight">
+            <div class="stat-label">Price / Rate</div>
+            <div class="stat-value" id="modal-price"></div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">Gold Purity</div>
+            <div class="stat-value" id="modal-purity"></div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">Net Weight</div>
+            <div class="stat-value" id="modal-weight"></div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">Status</div>
+            <div class="stat-value" id="modal-availability"></div>
+          </div>
+        </div>
+
+        <p class="modal-desc" id="modal-desc"></p>
+
+        <div id="modal-highlights-wrap" class="detail-section" style="display:none;">
+          <h4>Craftsmanship Details</h4>
+          <ul id="modal-highlights-list" class="detail-list"></ul>
+        </div>
+
+        <div class="modal-actions">
+          <a id="modal-whatsapp" class="btn-whatsapp" href="#" target="_blank" rel="noopener noreferrer">Inquire on WhatsApp</a>
+          <a id="modal-call" class="btn-call" href="tel:03159099155">Call 0315-9099155</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="data/jewellery-data.js"></script>
+  <script>
+    (function () {
+      const STORAGE_KEY = 'haroon_jewellers_catalog_override_v1';
+
+      function loadCatalog() {
+        try {
+          const saved = localStorage.getItem(STORAGE_KEY);
+          if (saved) {
+            const parsed = JSON.parse(saved);
+            if (parsed && Array.isArray(parsed.items)) {
+              return parsed;
+            }
+          }
+        } catch (err) {
+          console.warn('Could not read saved catalog override:', err);
+        }
+        return window.DEFAULT_JEWELLERY_CATALOG;
+      }
+
+      function escapeHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      const catalog = loadCatalog();
+      const shop = catalog.shop || {};
+      const visibleItems = (catalog.items || []).filter((item) => item.visible !== false);
+
+      // Populate shop header & footer
+      document.getElementById('shop-name').textContent = shop.name || 'HAROON JEWELLERS';
+      document.getElementById('shop-urdu-name').textContent = shop.urduName || 'ہارون جویلرز ٹوپی';
+      document.getElementById('shop-subtitle').textContent = shop.subtitle || 'Pure Gold & Bridal Jewellery';
+      document.getElementById('shop-badge').textContent = shop.badge || 'Pure Gold • Trusted Craft';
+      document.getElementById('shop-urdu-tagline').textContent = shop.urduTagline || '';
+      document.getElementById('shop-guarantee-en').textContent = shop.guaranteeEnglish || 'Always With Your Trust';
+      document.getElementById('shop-guarantee-ur').textContent = shop.guaranteeUrdu || '';
+
+      const phone = shop.phone || '0315-9099155';
+      const phoneDigits = phone.replace(/[^0-9]/g, '');
+      const waDigits = (shop.whatsappNumber || '923159099155').replace(/[^0-9]/g, '');
+      const groupUrl = shop.whatsappGroup || 'https://chat.whatsapp.com/Fv3sSDglR6y9eg46laFLc6';
+
+      document.getElementById('shop-address-short').textContent = '📍 ' + (shop.address || 'Raja Bazar, Karam Khan Market, Topi');
+      document.getElementById('footer-address').textContent = shop.address || 'Raja Bazar, Karam Khan Market, Topi, Swabi';
+      document.getElementById('footer-address-urdu').textContent = shop.addressUrdu || 'راجہ بازار، کرم خان مارکیٹ، ٹوپی';
+      document.getElementById('shop-ig').textContent = shop.instagram || '@haroonjewellerstopi';
+      document.getElementById('footer-ig').textContent = 'Instagram: ' + (shop.instagram || '@haroonjewellerstopi');
+
+      document.getElementById('hero-wa-btn').href = 'https://wa.me/' + waDigits;
+      document.getElementById('hero-wa-btn').textContent = 'WhatsApp: ' + phone;
+      document.getElementById('hero-call-btn').href = 'tel:' + phoneDigits;
+      document.getElementById('hero-group-btn').href = groupUrl;
+
+      document.getElementById('footer-phone').textContent = phone;
+      document.getElementById('footer-phone-link').href = 'tel:' + phoneDigits;
+      document.getElementById('footer-wa-link').href = 'https://wa.me/' + waDigits;
+      document.getElementById('footer-group-link').href = groupUrl;
+      document.getElementById('modal-call').href = 'tel:' + phoneDigits;
+      document.getElementById('modal-call').textContent = 'Call ' + phone;
+
+      const categories = ['All Jewellery', ...Array.from(new Set(visibleItems.map((i) => i.category).filter(Boolean)))];
+      let activeCategory = 'All Jewellery';
+      let searchQuery = '';
+
+      const filterTabsEl = document.getElementById('filter-tabs');
+      const featuredEl = document.getElementById('featured-section');
+      const itemsEl = document.getElementById('items-section');
+      const dividerEl = document.getElementById('catalog-divider');
+      const emptyEl = document.getElementById('empty-state');
+      const countEl = document.getElementById('item-count');
+
+      function renderTabs() {
+        filterTabsEl.innerHTML = categories
+          .map(
+            (cat) =>
+              `<button type="button" class="filter-btn ${cat === activeCategory ? 'active' : ''}" data-cat="${escapeHtml(cat)}">${escapeHtml(cat)}</button>`
+          )
+          .join('');
+
+        filterTabsEl.querySelectorAll('.filter-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            activeCategory = btn.getAttribute('data-cat');
+            renderTabs();
+            renderItems();
+          });
+        });
+      }
+
+      function matchesFilter(item) {
+        const catMatch = activeCategory === 'All Jewellery' || item.category === activeCategory;
+        if (!catMatch) return false;
+        if (!searchQuery) return true;
+        const haystack = [
+          item.title,
+          item.urduTitle,
+          item.category,
+          item.purity,
+          item.weight,
+          item.description,
+          ...(item.tags || []),
+          ...(item.highlights || [])
+        ]
+          .join(' ')
+          .toLowerCase();
+        return haystack.includes(searchQuery);
+      }
+
+      function renderJewelCard(item, isFeatured) {
+        return `
+          <button type="button" class="jewel-card ${isFeatured ? 'featured-card' : ''}" data-item-id="${escapeHtml(item.id)}">
+            <div class="card-image-wrap">
+              <img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.title)}" loading="lazy" />
+              ${item.badge ? `<span class="card-badge-float">${escapeHtml(item.badge)}</span>` : ''}
+              <span class="card-purity-float">${escapeHtml(item.purity || '22K Gold')}</span>
+            </div>
+            <div class="card-content">
+              <div>
+                <div class="card-cat">${escapeHtml(item.category)}</div>
+                <div class="item-title">${escapeHtml(item.title)}</div>
+                ${item.urduTitle ? `<div class="item-urdu-title urdu-text">${escapeHtml(item.urduTitle)}</div>` : ''}
+              </div>
+              <div class="tech-pills">
+                ${(item.tags || []).slice(0, 4).map((t) => `<span class="tech-pill">${escapeHtml(t)}</span>`).join('')}
+              </div>
+              <div class="card-meta-footer">
+                <div class="meta-pills">
+                  <span class="price-pill">${escapeHtml(item.price || 'Rate on WhatsApp')}</span>
+                  ${item.weight ? `<span class="weight-pill">${escapeHtml(item.weight)}</span>` : ''}
+                </div>
+                <span class="click-cta">View →</span>
+              </div>
+            </div>
+          </button>
+        `;
+      }
+
+      function renderItems() {
+        const filtered = visibleItems.filter(matchesFilter);
+        const featured = filtered.filter((i) => i.featured);
+        const standard = filtered.filter((i) => !i.featured);
+
+        countEl.textContent = `Showing ${filtered.length} of ${visibleItems.length} pieces`;
+
+        if (featured.length > 0) {
+          featuredEl.style.display = 'grid';
+          featuredEl.innerHTML = featured.map((i) => renderJewelCard(i, true)).join('');
+        } else {
+          featuredEl.style.display = 'none';
+          featuredEl.innerHTML = '';
+        }
+
+        if (standard.length > 0) {
+          dividerEl.style.display = featured.length > 0 ? 'flex' : 'none';
+          itemsEl.style.display = 'grid';
+          itemsEl.innerHTML = standard.map((i) => renderJewelCard(i, false)).join('');
+        } else {
+          dividerEl.style.display = 'none';
+          itemsEl.style.display = 'none';
+          itemsEl.innerHTML = '';
+        }
+
+        emptyEl.style.display = filtered.length === 0 ? 'block' : 'none';
+
+        document.querySelectorAll('[data-item-id]').forEach((card) => {
+          card.addEventListener('click', () => {
+            const id = card.getAttribute('data-item-id');
+            const item = visibleItems.find((i) => i.id === id);
+            if (item) openModal(item);
+          });
+        });
+      }
+
+      // MODAL LOGIC
+      const modalEl = document.getElementById('item-modal');
+      const modalCloseBtn = document.getElementById('modal-close');
+
+      function openModal(item) {
+        document.getElementById('modal-img').src = item.image || '';
+        document.getElementById('modal-img').alt = item.title || '';
+        document.getElementById('modal-category').textContent = item.category || '';
+        document.getElementById('modal-title').textContent = item.title || '';
+        document.getElementById('modal-urdu-title').textContent = item.urduTitle || '';
+        document.getElementById('modal-price').textContent = item.price || 'Rate on WhatsApp';
+        document.getElementById('modal-purity').textContent = item.purity || '22K Gold';
+        document.getElementById('modal-weight').textContent = item.weight || 'Inquire Weight';
+        document.getElementById('modal-availability').textContent = item.availability || 'In Stock';
+        document.getElementById('modal-desc').textContent = item.description || '';
+
+        const hlWrap = document.getElementById('modal-highlights-wrap');
+        const hlList = document.getElementById('modal-highlights-list');
+        if (item.highlights && item.highlights.length > 0) {
+          hlWrap.style.display = 'block';
+          hlList.innerHTML = item.highlights
+            .map((h) => `<li><span class="check-icon">◆</span><span>${escapeHtml(h)}</span></li>`)
+            .join('');
+        } else {
+          hlWrap.style.display = 'none';
+          hlList.innerHTML = '';
+        }
+
+        const waMsg = encodeURIComponent(
+          `Assalam-o-Alaikum Haroon Jewellers Topi, please share today's gold rate & details for "${item.title}" (${item.weight || 'standard weight'}).`
+        );
+        document.getElementById('modal-whatsapp').href = `https://wa.me/${waDigits}?text=${waMsg}`;
+
+        modalEl.classList.add('open');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeModal() {
+        modalEl.classList.remove('open');
+        document.body.style.overflow = '';
+      }
+
+      modalCloseBtn.addEventListener('click', closeModal);
+      modalEl.addEventListener('click', (e) => {
+        if (e.target === modalEl) closeModal();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && modalEl.classList.contains('open')) closeModal();
+      });
+
+      document.getElementById('search-input').addEventListener('input', (e) => {
+        searchQuery = e.target.value.trim().toLowerCase();
+        renderItems();
+      });
+
+      renderTabs();
+      renderItems();
+    })();
+  </script>
+</body>
+</html>
