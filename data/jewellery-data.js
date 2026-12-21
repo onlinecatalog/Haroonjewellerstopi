@@ -13,7 +13,7 @@ window.DEFAULT_JEWELLERY_CATALOG = {
     "guaranteeUrdu": "پکا تولہ • جدید اور روایتی ڈیزائن • آرڈر پر بھی جیولری تیار کی جاتی ہے",
     "phone": "0315-9099155",
     "whatsappNumber": "923159099155",
-    "whatsappGroup": "https:\/\/chat.whatsapp.com\/Fv3sSDglR6y9eg46laFLc6",
+    "whatsappGroup": "",
     "instagram": "@haroonjewellerstopi",
     "address": "Raja Bazar, Karam Khan Market, Topi, Swabi",
     "addressUrdu": "راجہ بازار، کرم خان مارکیٹ، ٹوپی"
@@ -518,6 +518,31 @@ window.DEFAULT_JEWELLERY_CATALOG = {
       "highlights": [
         "Intricate 3D floral silhouette",
         "Lightweight wide statement look"
+      ]
+    },
+    {
+      "id": "hj-21",
+      "title": "Leaf-Pattern Mesh Gold Kangans",
+      "urduTitle": "پتی ڈیزائن گولڈ کنگن",
+      "category": "Bangles & Bracelets",
+      "featured": false,
+      "visible": true,
+      "image": "assets\/items\/jewel_25_2584596745245263.jpg",
+      "badge": "Pair of 2",
+      "purity": "22K Gold",
+      "weight": "Inquire Weight",
+      "price": "Rate on WhatsApp",
+      "availability": "In Stock",
+      "tags": [
+        "Kangans",
+        "Bangles",
+        "Leaf Design",
+        "Mesh"
+      ],
+      "description": "Pair of wide gold kangans designed with interlocking leaf-shaped filigree patterns.",
+      "highlights": [
+        "Airy leaf-weave gold design",
+        "Wide statement presence on wrist"
       ]
     },
     {
