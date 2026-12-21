@@ -20,6 +20,75 @@ window.DEFAULT_JEWELLERY_CATALOG = {
   },
   "items": [
     {
+      "id": "hj-1797867727256",
+      "title": "Kareey",
+      "urduTitle": "",
+      "category": "kareey",
+      "featured": false,
+      "visible": true,
+      "image": "assets\/items\/jewel-1797867763989.jpg",
+      "badge": "",
+      "purity": "22K Gold",
+      "weight": "30.00 gram",
+      "price": "Rate on WhatsApp",
+      "availability": "Made to Order",
+      "tags": [
+        "22K Gold",
+        "New Design"
+      ],
+      "description": "",
+      "highlights": [
+        "Pure 22K gold",
+        "Available on order & in showroom"
+      ]
+    },
+    {
+      "id": "hj-1797867631342",
+      "title": "Lakat",
+      "urduTitle": "لاکٹ",
+      "category": "lakat",
+      "featured": false,
+      "visible": true,
+      "image": "assets\/items\/jewel-1797867644921.jpg",
+      "badge": "",
+      "purity": "21K Gold",
+      "weight": "6.00",
+      "price": "Rate on WhatsApp",
+      "availability": "Made to Order",
+      "tags": [
+        "21K Gold",
+        "New Design"
+      ],
+      "description": "",
+      "highlights": [
+        "Pure 21K gold",
+        "Available on order & in showroom"
+      ]
+    },
+    {
+      "id": "hj-1797867478293",
+      "title": "Lakat",
+      "urduTitle": "",
+      "category": "lakat",
+      "featured": false,
+      "visible": true,
+      "image": "assets\/items\/jewel-1797867491363.jpg",
+      "badge": "",
+      "purity": "21K Gold",
+      "weight": "5.00gram",
+      "price": "Rate on WhatsApp",
+      "availability": "Made to Order",
+      "tags": [
+        "22K Gold",
+        "New Design"
+      ],
+      "description": "",
+      "highlights": [
+        "Pure 22K gold",
+        "Available on order & in showroom"
+      ]
+    },
+    {
       "id": "hj-1797867285641",
       "title": "Bali",
       "urduTitle": "",
