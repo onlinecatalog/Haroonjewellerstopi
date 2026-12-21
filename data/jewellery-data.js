@@ -13,7 +13,7 @@ window.DEFAULT_JEWELLERY_CATALOG = {
     "guaranteeUrdu": "پکا تولہ • جدید اور روایتی ڈیزائن • آرڈر پر بھی جیولری تیار کی جاتی ہے",
     "phone": "0315-9099155",
     "whatsappNumber": "923159099155",
-    "whatsappGroup": "https:\/\/chat.whatsapp.com\/Fv3sSDglR6y9eg46laFLc6",
+    "whatsappGroup": "https:\/\/chat.whatsapp.com\/Kxf4zUa3bVg2aZnX3WHQ0H?s=cl&p=a&iam=2",
     "instagram": "@haroonjewellerstopi",
     "address": "Raja Bazar, Karam Khan Market, Topi, Swabi",
     "addressUrdu": "راجہ بازار، کرم خان مارکیٹ، ٹوپی"
