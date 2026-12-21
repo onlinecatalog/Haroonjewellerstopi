@@ -20,6 +20,75 @@ window.DEFAULT_JEWELLERY_CATALOG = {
   },
   "items": [
     {
+      "id": "hj-1797868096571",
+      "title": "Kareey",
+      "urduTitle": "",
+      "category": "kareey",
+      "featured": false,
+      "visible": true,
+      "image": "assets\/items\/jewel-1797868112833.jpg",
+      "badge": "6 pic",
+      "purity": "22K Gold",
+      "weight": "65.00 gram",
+      "price": "Rate on WhatsApp",
+      "availability": "Made to Order",
+      "tags": [
+        "22K Gold",
+        "New Design"
+      ],
+      "description": "",
+      "highlights": [
+        "Pure 22K gold",
+        "Available on order & in showroom"
+      ]
+    },
+    {
+      "id": "hj-1797867999364",
+      "title": "Kareey",
+      "urduTitle": "",
+      "category": "kareey",
+      "featured": false,
+      "visible": true,
+      "image": "assets\/items\/jewel-1797868029326.jpg",
+      "badge": "4 pic",
+      "purity": "22K Gold",
+      "weight": "50.00gram",
+      "price": "Rate on WhatsApp",
+      "availability": "In Stock",
+      "tags": [
+        "22K Gold",
+        "New Design"
+      ],
+      "description": "",
+      "highlights": [
+        "Pure 22K gold",
+        "Available on order & in showroom"
+      ]
+    },
+    {
+      "id": "hj-1797867887189",
+      "title": "Bali",
+      "urduTitle": "بالی",
+      "category": "bali",
+      "featured": false,
+      "visible": true,
+      "image": "assets\/items\/jewel-1797867913118.jpg",
+      "badge": "",
+      "purity": "22K Gold",
+      "weight": "3.5 gram",
+      "price": "Rate on WhatsApp",
+      "availability": "Made to Order",
+      "tags": [
+        "22K Gold",
+        "New Design"
+      ],
+      "description": "",
+      "highlights": [
+        "Pure 22K gold",
+        "Available on order & in showroom"
+      ]
+    },
+    {
       "id": "hj-1797867727256",
       "title": "Kareey",
       "urduTitle": "",
