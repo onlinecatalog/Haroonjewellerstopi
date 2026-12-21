@@ -20,6 +20,29 @@ window.DEFAULT_JEWELLERY_CATALOG = {
   },
   "items": [
     {
+      "id": "hj-1797868763317",
+      "title": "Ring",
+      "urduTitle": "",
+      "category": "Rings",
+      "featured": false,
+      "visible": true,
+      "image": "assets\/items\/jewel-1797868877616.jpg",
+      "badge": "",
+      "purity": "22K Gold",
+      "weight": "2.00 and 3.00 gram",
+      "price": "Rate on WhatsApp",
+      "availability": "In Stock",
+      "tags": [
+        "22K Gold",
+        "New Design"
+      ],
+      "description": "",
+      "highlights": [
+        "Pure 22K gold",
+        "Available on order & in showroom"
+      ]
+    },
+    {
       "id": "hj-1797868096571",
       "title": "Kareey",
       "urduTitle": "",
