@@ -521,31 +521,6 @@ window.DEFAULT_JEWELLERY_CATALOG = {
       ]
     },
     {
-      "id": "hj-21",
-      "title": "Leaf-Pattern Mesh Gold Kangans",
-      "urduTitle": "پتی ڈیزائن گولڈ کنگن",
-      "category": "Bangles & Bracelets",
-      "featured": false,
-      "visible": true,
-      "image": "assets\/items\/jewel_25_2584596745245263.jpg",
-      "badge": "Pair of 2",
-      "purity": "22K Gold",
-      "weight": "Inquire Weight",
-      "price": "Rate on WhatsApp",
-      "availability": "In Stock",
-      "tags": [
-        "Kangans",
-        "Bangles",
-        "Leaf Design",
-        "Mesh"
-      ],
-      "description": "Pair of wide gold kangans designed with interlocking leaf-shaped filigree patterns.",
-      "highlights": [
-        "Airy leaf-weave gold design",
-        "Wide statement presence on wrist"
-      ]
-    },
-    {
       "id": "hj-22",
       "title": "V-Shape Filigree Gold Necklace Set",
       "urduTitle": "وی شیپ گولڈ نیکلس سیٹ",
