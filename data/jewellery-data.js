@@ -288,29 +288,20 @@ window.DEFAULT_JEWELLERY_CATALOG = {
     },
     {
       "id": "hj-12",
-      "title": "Complete Gold Rani Haar Bridal Set",
+      "title": "Haar",
       "urduTitle": "مکمل رانی ہار برائیڈل سیٹ",
-      "category": "Bridal & Choker Sets",
+      "category": "haar set",
       "featured": false,
       "visible": true,
       "image": "assets\/items\/jewel_14_2644855279219409.jpg",
       "badge": "Full 4-Piece Set",
       "purity": "22K Gold",
-      "weight": "Inquire Weight",
+      "weight": "60.00 gram",
       "price": "Rate on WhatsApp",
-      "availability": "In Stock",
-      "tags": [
-        "Rani Haar",
-        "Bridal Set",
-        "Tikka",
-        "Ring",
-        "Earrings"
-      ],
-      "description": "Complete bridal ensemble including long Rani Haar necklace, earrings, maang tikka, and matching ring.",
-      "highlights": [
-        "4-piece full bridal set (Haar, Earrings, Tikka, Ring)",
-        "Classic woven gold belt & heavy pendant"
-      ]
+      "availability": "Made to Order",
+      "tags": [],
+      "description": "",
+      "highlights": []
     },
     {
       "id": "hj-13",
