@@ -23,7 +23,7 @@ window.DEFAULT_JEWELLERY_CATALOG = {
       "id": "hj-1797842878861",
       "title": "Kantey",
       "urduTitle": "",
-      "category": "Rings",
+      "category": "kantey",
       "featured": false,
       "visible": true,
       "image": "assets\/items\/jewel-1797842915973.jpg",
