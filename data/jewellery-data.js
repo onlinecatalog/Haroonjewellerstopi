@@ -20,6 +20,29 @@ window.DEFAULT_JEWELLERY_CATALOG = {
   },
   "items": [
     {
+      "id": "hj-1797842878861",
+      "title": "Kantey",
+      "urduTitle": "",
+      "category": "Rings",
+      "featured": false,
+      "visible": true,
+      "image": "assets\/items\/jewel-1797842915973.jpg",
+      "badge": "",
+      "purity": "22K Gold",
+      "weight": "6.00 gram",
+      "price": "Rate on WhatsApp",
+      "availability": "Made to Order",
+      "tags": [
+        "22K Gold",
+        "New Design"
+      ],
+      "description": "",
+      "highlights": [
+        "Pure 22K gold",
+        "Available on order & in showroom"
+      ]
+    },
+    {
       "id": "hj-1797842493127",
       "title": "Set Kantey",
       "urduTitle": "سیٹ کانٹے",
@@ -191,31 +214,6 @@ window.DEFAULT_JEWELLERY_CATALOG = {
       ]
     },
     {
-      "id": "hj-09",
-      "title": "Delicate Gold Chain Bracelets",
-      "urduTitle": "نازک گولڈ بریسلیٹ",
-      "category": "Bangles & Bracelets",
-      "featured": false,
-      "visible": true,
-      "image": "assets\/items\/jewel_09_2735091443529125.jpg",
-      "badge": "2.4g – 3.0g",
-      "purity": "21K \/ 22K Gold",
-      "weight": "2.40 – 3.00 gram",
-      "price": "Rate on WhatsApp",
-      "availability": "In Stock",
-      "tags": [
-        "Bracelet",
-        "Lightweight",
-        "Gift",
-        "Daily Wear"
-      ],
-      "description": "Lightweight everyday gold chain bracelets featuring floral center motifs (2.40g to 3.00g).",
-      "highlights": [
-        "Lightweight 2.40g to 3.00g options",
-        "Ideal for gifts and daily wear"
-      ]
-    },
-    {
       "id": "hj-10",
       "title": "Mirror & Ruby Chandbali Jhumkas",
       "urduTitle": "چاند بالی جھمکے",
@@ -317,31 +315,6 @@ window.DEFAULT_JEWELLERY_CATALOG = {
       ]
     },
     {
-      "id": "hj-14",
-      "title": "Stone-Studded Maala Gold Set (10.58g)",
-      "urduTitle": "نگینوں والا مالا سیٹ",
-      "category": "Necklaces & Sets",
-      "featured": false,
-      "visible": true,
-      "image": "assets\/items\/jewel_16_2636867400018197.jpg",
-      "badge": "10.58 Gram",
-      "purity": "21K \/ 22K Gold",
-      "weight": "10.58 gram",
-      "price": "Rate on WhatsApp",
-      "availability": "In Stock",
-      "tags": [
-        "Maala Set",
-        "10.58g",
-        "Stone Work",
-        "Lightweight"
-      ],
-      "description": "Elegant 10.58-gram floral maala necklace set studded with sparkling stones and paired with matching tops.",
-      "highlights": [
-        "Lightweight 10.580 gram set",
-        "Floral leaf motif with matching earrings"
-      ]
-    },
-    {
       "id": "hj-15",
       "title": "Heavy Filigree Gold Kangans (70g)",
       "urduTitle": "بھاری جالی گولڈ کنگن",
@@ -396,7 +369,7 @@ window.DEFAULT_JEWELLERY_CATALOG = {
       "urduTitle": "شاہی گولڈ مانگ ٹیکہ",
       "category": "Tikka & Traditional",
       "featured": false,
-      "visible": true,
+      "visible": false,
       "image": "assets\/items\/jewel_20_2621636131541324.jpg",
       "badge": "Bridal Tikka",
       "purity": "22K Gold",
@@ -420,7 +393,7 @@ window.DEFAULT_JEWELLERY_CATALOG = {
       "urduTitle": "اینٹیک گولڈ مانگ ٹیکہ",
       "category": "Tikka & Traditional",
       "featured": false,
-      "visible": true,
+      "visible": false,
       "image": "assets\/items\/jewel_22_2621636038208000.jpg",
       "badge": "Antique Finish",
       "purity": "22K Gold",
@@ -463,56 +436,6 @@ window.DEFAULT_JEWELLERY_CATALOG = {
       ]
     },
     {
-      "id": "hj-20",
-      "title": "Lotus Filigree Gold Pendant",
-      "urduTitle": "کنول پھول گولڈ لاکٹ",
-      "category": "Pendants & Lockets",
-      "featured": false,
-      "visible": true,
-      "image": "assets\/items\/jewel_24_2585851725119765.jpg",
-      "badge": "Handcrafted",
-      "purity": "22K Gold",
-      "weight": "Inquire Weight",
-      "price": "Rate on WhatsApp",
-      "availability": "In Stock",
-      "tags": [
-        "Pendant",
-        "Lotus",
-        "Floral",
-        "Filigree"
-      ],
-      "description": "Multi-layered lotus petal gold pendant with fine openwork lace texture.",
-      "highlights": [
-        "Intricate 3D floral silhouette",
-        "Lightweight wide statement look"
-      ]
-    },
-    {
-      "id": "hj-22",
-      "title": "V-Shape Filigree Gold Necklace Set",
-      "urduTitle": "وی شیپ گولڈ نیکلس سیٹ",
-      "category": "Necklaces & Sets",
-      "featured": false,
-      "visible": true,
-      "image": "assets\/items\/jewel_26_2581193798918891.jpg",
-      "badge": "22K Set",
-      "purity": "22K Gold",
-      "weight": "Inquire Weight",
-      "price": "Rate on WhatsApp",
-      "availability": "In Stock",
-      "tags": [
-        "V-Necklace",
-        "Filigree",
-        "Set",
-        "Earrings"
-      ],
-      "description": "Sleek V-collar gold necklace with delicate filigree triangles and matching leaf-shaped earrings.",
-      "highlights": [
-        "V-collar silhouette for modern & traditional outfits",
-        "Matching pair of stud-drop earrings"
-      ]
-    },
-    {
       "id": "hj-23",
       "title": "Double-Tier Bridal Gold Jhumkas",
       "urduTitle": "ڈبل جھمکی گولڈ بالیاں",
@@ -537,30 +460,6 @@ window.DEFAULT_JEWELLERY_CATALOG = {
       ]
     },
     {
-      "id": "hj-24",
-      "title": "Chandelier Tassel Gold Earrings",
-      "urduTitle": "شاندیلیئر گولڈ بالیاں",
-      "category": "Earrings & Jhumkas",
-      "featured": false,
-      "visible": true,
-      "image": "assets\/items\/jewel_28_2581192442252360.jpg",
-      "badge": "Statement Drops",
-      "purity": "22K Gold",
-      "weight": "Inquire Weight",
-      "price": "Rate on WhatsApp",
-      "availability": "In Stock",
-      "tags": [
-        "Chandelier",
-        "Earrings",
-        "Tassel"
-      ],
-      "description": "Long fan-shaped chandelier earrings crafted in matte & polished gold with cascading chain tassels.",
-      "highlights": [
-        "Dramatic wedding & party silhouette",
-        "Fine gold tassel fringe"
-      ]
-    },
-    {
       "id": "hj-25",
       "title": "Sunflower Filigree Gold Locket",
       "urduTitle": "سن فلاور گولڈ لاکٹ",
@@ -582,55 +481,6 @@ window.DEFAULT_JEWELLERY_CATALOG = {
       "highlights": [
         "Bold layered floral centerpiece",
         "Sturdy bail fits thick or thin chains"
-      ]
-    },
-    {
-      "id": "hj-26",
-      "title": "Carved Lattice Gold Kangans (Pair)",
-      "urduTitle": "جالی دار گولڈ کنگن",
-      "category": "Bangles & Bracelets",
-      "featured": false,
-      "visible": true,
-      "image": "assets\/items\/jewel_30_2579563832415221.jpg",
-      "badge": "20g – 35g Style",
-      "purity": "22K Gold",
-      "weight": "20 – 35 gram",
-      "price": "Rate on WhatsApp",
-      "availability": "In Stock",
-      "tags": [
-        "Kangans",
-        "Lattice",
-        "Bangles"
-      ],
-      "description": "Pair of richly carved gold kangans with oval lattice cutouts and diamond-cut facets.",
-      "highlights": [
-        "Available in 20g to 35g weight range",
-        "High-sparkle engraved edges"
-      ]
-    },
-    {
-      "id": "hj-27",
-      "title": "Classic 24g Gold Guluband Set",
-      "urduTitle": "24 گرام گولڈ گلوبند سیٹ",
-      "category": "Necklaces & Sets",
-      "featured": false,
-      "visible": true,
-      "image": "assets\/items\/jewel_31_2578979349140336.jpg",
-      "badge": "24.00 Gram",
-      "purity": "22K Gold",
-      "weight": "24.00 gram",
-      "price": "Rate on WhatsApp",
-      "availability": "In Stock",
-      "tags": [
-        "Gold Set",
-        "24g",
-        "Guluband",
-        "Necklace"
-      ],
-      "description": "Authentic 24.00-gram scalloped gold necklace set with matching traditional earrings.",
-      "highlights": [
-        "Verified 24.00 gram total weight",
-        "Classic scalloped drop detailing"
       ]
     },
     {
@@ -683,30 +533,6 @@ window.DEFAULT_JEWELLERY_CATALOG = {
       ]
     },
     {
-      "id": "hj-30",
-      "title": "Delicate Crescent Gold Necklace",
-      "urduTitle": "نازک ہلال گولڈ ہار",
-      "category": "Necklaces & Sets",
-      "featured": false,
-      "visible": true,
-      "image": "assets\/items\/jewel_34_2578035985901339.jpg",
-      "badge": "Fine Filigree",
-      "purity": "22K Gold",
-      "weight": "Inquire Weight",
-      "price": "Rate on WhatsApp",
-      "availability": "In Stock",
-      "tags": [
-        "Necklace",
-        "Delicate",
-        "Filigree"
-      ],
-      "description": "Graceful crescent collar necklace with fine filigree arches and delicate golden drops.",
-      "highlights": [
-        "Lightweight collar fit",
-        "Fine artisanal goldwork"
-      ]
-    },
-    {
       "id": "hj-31",
       "title": "Engraved V-Collar Gold Set",
       "urduTitle": "کندہ کاری گولڈ سیٹ",
@@ -756,30 +582,6 @@ window.DEFAULT_JEWELLERY_CATALOG = {
       ]
     },
     {
-      "id": "hj-33",
-      "title": "Floral Link Gold Bangles Set",
-      "urduTitle": "پھول لنک گولڈ چوڑیاں",
-      "category": "Bangles & Bracelets",
-      "featured": false,
-      "visible": true,
-      "image": "assets\/items\/jewel_38_2570910769947194.jpg",
-      "badge": "Floral Cut",
-      "purity": "22K Gold",
-      "weight": "Inquire Weight",
-      "price": "Rate on WhatsApp",
-      "availability": "In Stock",
-      "tags": [
-        "Bangles",
-        "Floral",
-        "Kangans"
-      ],
-      "description": "Intricate floral-link and leaf-cut gold bangles crafted for weddings and festive gifting.",
-      "highlights": [
-        "Multiple floral-cut bangle styles",
-        "Pure 22K gold shine"
-      ]
-    },
-    {
       "id": "hj-34",
       "title": "Ruby & Pearl Bridal Choker Set",
       "urduTitle": "یاقوت اور موتی برائیڈل سیٹ",
@@ -805,31 +607,6 @@ window.DEFAULT_JEWELLERY_CATALOG = {
       ]
     },
     {
-      "id": "hj-35",
-      "title": "Trio Designer Gold Rings",
-      "urduTitle": "ڈیزائنر گولڈ انگوٹھیاں",
-      "category": "Rings",
-      "featured": false,
-      "visible": true,
-      "image": "assets\/items\/jewel_40_2570345000003771.jpg",
-      "badge": "3 Designs",
-      "purity": "22K Gold",
-      "weight": "Inquire Weight",
-      "price": "Rate on WhatsApp",
-      "availability": "In Stock",
-      "tags": [
-        "Rings",
-        "Square",
-        "Floral",
-        "Statement"
-      ],
-      "description": "Statement gold cocktail rings featuring square lattice, floral rosette, and textured leaf motifs.",
-      "highlights": [
-        "Sold individually or as a trio",
-        "Custom ring sizing available"
-      ]
-    },
-    {
       "id": "hj-36",
       "title": "Boxed Bridal Filigree Necklace Set",
       "urduTitle": "جالی برائیڈل نیکلس سیٹ",
@@ -851,30 +628,6 @@ window.DEFAULT_JEWELLERY_CATALOG = {
       "highlights": [
         "Fine filigree collar + tiered drops",
         "Matching bridal jhumkas included"
-      ]
-    },
-    {
-      "id": "hj-45",
-      "title": "Fringe Drop Gold Necklace Set",
-      "urduTitle": "جھالر ڈراپ نیکلس سیٹ",
-      "category": "Necklaces & Sets",
-      "featured": false,
-      "visible": true,
-      "image": "assets\/items\/jewel_50_2566041187100819.jpg",
-      "badge": "Delicate Set",
-      "purity": "22K Gold",
-      "weight": "Inquire Weight",
-      "price": "Rate on WhatsApp",
-      "availability": "In Stock",
-      "tags": [
-        "Necklace Set",
-        "Fringe",
-        "Earrings"
-      ],
-      "description": "Graceful fringe-drop gold necklace set with matching floral earrings.",
-      "highlights": [
-        "Includes matching pair of earrings",
-        "Lightweight party & bridal wear"
       ]
     },
     {
