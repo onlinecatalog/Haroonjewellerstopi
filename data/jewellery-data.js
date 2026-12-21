@@ -20,6 +20,29 @@ window.DEFAULT_JEWELLERY_CATALOG = {
   },
   "items": [
     {
+      "id": "hj-1797839872948",
+      "title": "Set",
+      "urduTitle": "",
+      "category": "Necklaces & Sets",
+      "featured": false,
+      "visible": true,
+      "image": "assets\/items\/jewel-1797839891684.jpg",
+      "badge": "gold",
+      "purity": "21K Gold",
+      "weight": "Inquire Weight",
+      "price": "12.150 gram",
+      "availability": "Made to Order",
+      "tags": [
+        "21K Gold",
+        "New Design"
+      ],
+      "description": "",
+      "highlights": [
+        "Pure 22K gold and 21k",
+        "Available on order & in showroom"
+      ]
+    },
+    {
       "id": "hj-02",
       "title": "Kundan Ruby & Emerald Choker Set",
       "urduTitle": "کندن چوکر برائیڈل سیٹ",
