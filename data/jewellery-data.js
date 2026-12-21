@@ -13,38 +13,12 @@ window.DEFAULT_JEWELLERY_CATALOG = {
     "guaranteeUrdu": "پکا تولہ • جدید اور روایتی ڈیزائن • آرڈر پر بھی جیولری تیار کی جاتی ہے",
     "phone": "0315-9099155",
     "whatsappNumber": "923159099155",
-    "whatsappGroup": "",
+    "whatsappGroup": "https:\/\/chat.whatsapp.com\/Fv3sSDglR6y9eg46laFLc6",
     "instagram": "@haroonjewellerstopi",
     "address": "Raja Bazar, Karam Khan Market, Topi, Swabi",
     "addressUrdu": "راجہ بازار، کرم خان مارکیٹ، ٹوپی"
   },
   "items": [
-    {
-      "id": "hj-01",
-      "title": "Royal Gold Bridal Necklace",
-      "urduTitle": "شاہی گولڈ ہار سیٹ",
-      "category": "Necklaces & Sets",
-      "featured": true,
-      "visible": true,
-      "image": "assets\/items\/jewel_03_2863032820734986.jpg",
-      "badge": "Signature Bridal",
-      "purity": "22K Gold",
-      "weight": "Inquire Weight",
-      "price": "Rate on WhatsApp",
-      "availability": "In Stock",
-      "tags": [
-        "Bridal Set",
-        "Necklace",
-        "Earrings",
-        "22K Gold"
-      ],
-      "description": "Intricately crafted bridal gold necklace paired with matching traditional drop earrings, designed for weddings and grand occasions.",
-      "highlights": [
-        "Includes statement necklace and matching earrings",
-        "Fine hand-engraved filigree detailing",
-        "Custom weight & polish available on order"
-      ]
-    },
     {
       "id": "hj-02",
       "title": "Kundan Ruby & Emerald Choker Set",
@@ -99,57 +73,6 @@ window.DEFAULT_JEWELLERY_CATALOG = {
       ]
     },
     {
-      "id": "hj-04",
-      "title": "Floral Filigree Gold Ring (3.5g)",
-      "urduTitle": "پھول ڈیزائن سونے کی انگوٹھی",
-      "category": "Rings",
-      "featured": true,
-      "visible": true,
-      "image": "assets\/items\/jewel_19_2635090450195892.jpg",
-      "badge": "3.5 Gram",
-      "purity": "21K \/ 22K Gold",
-      "weight": "3.50 gram",
-      "price": "Rate on WhatsApp",
-      "availability": "In Stock",
-      "tags": [
-        "Ring",
-        "Floral",
-        "3.5g",
-        "Filigree"
-      ],
-      "description": "Delicate layered floral gold ring crafted with airy filigree petals for a bold yet lightweight look.",
-      "highlights": [
-        "Verified 3.50 gram weight",
-        "3D layered petal craftsmanship",
-        "Comfortable adjustable\/sized band"
-      ]
-    },
-    {
-      "id": "hj-05",
-      "title": "Filigree Floral Gold Pendant",
-      "urduTitle": "پھول والا گولڈ لاکٹ",
-      "category": "Pendants & Lockets",
-      "featured": false,
-      "visible": true,
-      "image": "assets\/items\/jewel_05_2800506396987629.jpg",
-      "badge": "22K Craft",
-      "purity": "22K Gold",
-      "weight": "Inquire Weight",
-      "price": "Rate on WhatsApp",
-      "availability": "In Stock",
-      "tags": [
-        "Pendant",
-        "Locket",
-        "Floral",
-        "Filigree"
-      ],
-      "description": "Scalloped floral gold medallion pendant featuring fine jaali openwork and raised petal center.",
-      "highlights": [
-        "Pairs with any gold rope or box chain",
-        "Fine jaali filigree finish"
-      ]
-    },
-    {
       "id": "hj-06",
       "title": "Butterfly Filigree Gold Locket",
       "urduTitle": "بٹر فلائی گولڈ لاکٹ",
@@ -171,31 +94,6 @@ window.DEFAULT_JEWELLERY_CATALOG = {
       "highlights": [
         "Intricate butterfly centerpiece",
         "Ideal for daily or festive wear"
-      ]
-    },
-    {
-      "id": "hj-07",
-      "title": "Traditional Kanthi Gold Set (24.5g)",
-      "urduTitle": "کنٹھی گولڈ سیٹ",
-      "category": "Necklaces & Sets",
-      "featured": false,
-      "visible": true,
-      "image": "assets\/items\/jewel_07_2797976870573915.jpg",
-      "badge": "24.50 Gram",
-      "purity": "22K Gold",
-      "weight": "24.50 gram",
-      "price": "Rate on WhatsApp",
-      "availability": "In Stock",
-      "tags": [
-        "Kanthi Set",
-        "24.5g",
-        "Necklace",
-        "Earrings"
-      ],
-      "description": "Classic 24.50-gram Kanthi necklace set with ornate center drop and matching chandelier earrings.",
-      "highlights": [
-        "Net weight: 24.500 gram",
-        "Includes matching pair of drop earrings"
       ]
     },
     {
@@ -518,31 +416,6 @@ window.DEFAULT_JEWELLERY_CATALOG = {
       "highlights": [
         "Intricate 3D floral silhouette",
         "Lightweight wide statement look"
-      ]
-    },
-    {
-      "id": "hj-21",
-      "title": "Leaf-Pattern Mesh Gold Kangans",
-      "urduTitle": "پتی ڈیزائن گولڈ کنگن",
-      "category": "Bangles & Bracelets",
-      "featured": false,
-      "visible": true,
-      "image": "assets\/items\/jewel_25_2584596745245263.jpg",
-      "badge": "Pair of 2",
-      "purity": "22K Gold",
-      "weight": "Inquire Weight",
-      "price": "Rate on WhatsApp",
-      "availability": "In Stock",
-      "tags": [
-        "Kangans",
-        "Bangles",
-        "Leaf Design",
-        "Mesh"
-      ],
-      "description": "Pair of wide gold kangans designed with interlocking leaf-shaped filigree patterns.",
-      "highlights": [
-        "Airy leaf-weave gold design",
-        "Wide statement presence on wrist"
       ]
     },
     {
@@ -909,205 +782,6 @@ window.DEFAULT_JEWELLERY_CATALOG = {
       "highlights": [
         "Fine filigree collar + tiered drops",
         "Matching bridal jhumkas included"
-      ]
-    },
-    {
-      "id": "hj-37",
-      "title": "Diamond-Cut Stone Gold Ring (1.27g)",
-      "urduTitle": "نگینے والی ہلکی انگوٹھی",
-      "category": "Rings",
-      "featured": false,
-      "visible": true,
-      "image": "assets\/items\/jewel_42_2567588076946130.jpg",
-      "badge": "1.270 Gram",
-      "purity": "21K \/ 22K Gold",
-      "weight": "1.270 gram",
-      "price": "Rate on WhatsApp",
-      "availability": "In Stock",
-      "tags": [
-        "Ring",
-        "1.27g",
-        "Lightweight",
-        "Daily Wear"
-      ],
-      "description": "Lightweight 1.270-gram diamond-cut gold ring with shimmering center stone.",
-      "highlights": [
-        "Tagged net weight: 1.270 gram",
-        "Affordable gift & daily-wear choice"
-      ]
-    },
-    {
-      "id": "hj-38",
-      "title": "Engraved Marquise Gold Ring (0.98g)",
-      "urduTitle": "مارکیز گولڈ انگوٹھی",
-      "category": "Rings",
-      "featured": false,
-      "visible": true,
-      "image": "assets\/items\/jewel_43_2567588036946134.jpg",
-      "badge": "0.980 Gram",
-      "purity": "21K \/ 22K Gold",
-      "weight": "0.980 gram",
-      "price": "Rate on WhatsApp",
-      "availability": "In Stock",
-      "tags": [
-        "Ring",
-        "0.98g",
-        "Lightweight",
-        "Marquise"
-      ],
-      "description": "Sleek marquise-top gold ring with fine engraved ridges, weighing under 1 gram.",
-      "highlights": [
-        "Tagged weight: 0.980 gram",
-        "Elegant elongated marquise face"
-      ]
-    },
-    {
-      "id": "hj-39",
-      "title": "Floral & Heart Gold Rings (1.58g)",
-      "urduTitle": "ہارٹ اور فلاور انگوٹھی",
-      "category": "Rings",
-      "featured": false,
-      "visible": true,
-      "image": "assets\/items\/jewel_44_2567587996946138.jpg",
-      "badge": "1.580 Gram",
-      "purity": "21K \/ 22K Gold",
-      "weight": "1.580 gram",
-      "price": "Rate on WhatsApp",
-      "availability": "In Stock",
-      "tags": [
-        "Ring",
-        "1.58g",
-        "Heart",
-        "Floral"
-      ],
-      "description": "Charming lightweight gold rings featuring floral cluster and delicate heart cutout designs.",
-      "highlights": [
-        "Tagged weight: 1.580 gram",
-        "Ideal gift for engagements & birthdays"
-      ]
-    },
-    {
-      "id": "hj-40",
-      "title": "Cluster Starlight Gold Ring (1.14g)",
-      "urduTitle": "اسٹار کلسٹر انگوٹھی",
-      "category": "Rings",
-      "featured": false,
-      "visible": true,
-      "image": "assets\/items\/jewel_45_2567587960279475.jpg",
-      "badge": "1.140 Gram",
-      "purity": "21K \/ 22K Gold",
-      "weight": "1.140 gram",
-      "price": "Rate on WhatsApp",
-      "availability": "In Stock",
-      "tags": [
-        "Ring",
-        "1.14g",
-        "Cluster",
-        "Lightweight"
-      ],
-      "description": "Round cluster-style gold ring with diamond-cut facets for subtle everyday sparkle.",
-      "highlights": [
-        "Tagged weight: 1.140 gram",
-        "Smooth comfort-fit band"
-      ]
-    },
-    {
-      "id": "hj-41",
-      "title": "Flower Stone Gold Ring (1.01g)",
-      "urduTitle": "پھول نگینہ انگوٹھی",
-      "category": "Rings",
-      "featured": false,
-      "visible": true,
-      "image": "assets\/items\/jewel_46_2567587900279481.jpg",
-      "badge": "1.010 Gram",
-      "purity": "21K \/ 22K Gold",
-      "weight": "1.010 gram",
-      "price": "Rate on WhatsApp",
-      "availability": "In Stock",
-      "tags": [
-        "Ring",
-        "1.01g",
-        "Flower",
-        "Gift"
-      ],
-      "description": "Delicate petal-shaped gold ring weighing 1.010 gram with sparkling center stone accents.",
-      "highlights": [
-        "Tagged weight: 1.010 gram",
-        "Lightweight everyday elegance"
-      ]
-    },
-    {
-      "id": "hj-42",
-      "title": "Beaded Signet Gold Ring (0.98g)",
-      "urduTitle": "گولڈ سگنیٹ انگوٹھی",
-      "category": "Rings",
-      "featured": false,
-      "visible": true,
-      "image": "assets\/items\/jewel_47_2567587850279486.jpg",
-      "badge": "0.980 Gram",
-      "purity": "21K \/ 22K Gold",
-      "weight": "0.980 gram",
-      "price": "Rate on WhatsApp",
-      "availability": "In Stock",
-      "tags": [
-        "Ring",
-        "0.98g",
-        "Signet",
-        "Lightweight"
-      ],
-      "description": "Compact square-mesh gold ring at 0.980 gram with textured beaded crown.",
-      "highlights": [
-        "Tagged weight: 0.980 gram",
-        "Durable everyday band"
-      ]
-    },
-    {
-      "id": "hj-43",
-      "title": "Geometric Filigree Gold Ring (1.27g)",
-      "urduTitle": "جیومیٹرک گولڈ انگوٹھی",
-      "category": "Rings",
-      "featured": false,
-      "visible": true,
-      "image": "assets\/items\/jewel_48_2567587800279491.jpg",
-      "badge": "1.270 Gram",
-      "purity": "21K \/ 22K Gold",
-      "weight": "1.270 gram",
-      "price": "Rate on WhatsApp",
-      "availability": "In Stock",
-      "tags": [
-        "Ring",
-        "1.27g",
-        "Geometric"
-      ],
-      "description": "Geometric kite-shaped gold ring with intricate beaded texture and 1.270-gram tag weight.",
-      "highlights": [
-        "Tagged weight: 1.270 gram",
-        "Fine diamond-cut highlights"
-      ]
-    },
-    {
-      "id": "hj-44",
-      "title": "Diamond Lattice Gold Ring (1.05g)",
-      "urduTitle": "ڈائمنڈ جالی انگوٹھی",
-      "category": "Rings",
-      "featured": false,
-      "visible": true,
-      "image": "assets\/items\/jewel_49_2567587743612830.jpg",
-      "badge": "1.050 Gram",
-      "purity": "21K \/ 22K Gold",
-      "weight": "1.050 gram",
-      "price": "Rate on WhatsApp",
-      "availability": "In Stock",
-      "tags": [
-        "Ring",
-        "1.05g",
-        "Lattice",
-        "Daily Wear"
-      ],
-      "description": "Crisp diamond-lattice gold ring weighing 1.050 gram, crafted for effortless daily style.",
-      "highlights": [
-        "Tagged weight: 1.050 gram",
-        "Lightweight & comfortable"
       ]
     },
     {
