@@ -20,6 +20,29 @@ window.DEFAULT_JEWELLERY_CATALOG = {
   },
   "items": [
     {
+      "id": "hj-1797844876551",
+      "title": "Bali",
+      "urduTitle": "",
+      "category": "bali",
+      "featured": false,
+      "visible": true,
+      "image": "assets\/items\/jewel-1797844885416.jpg",
+      "badge": "",
+      "purity": "21K Gold",
+      "weight": "Inquire Weight",
+      "price": "Rate on WhatsApp",
+      "availability": "In Stock",
+      "tags": [
+        "21K Gold",
+        "New Design"
+      ],
+      "description": "",
+      "highlights": [
+        "Pure 21K gold",
+        "Available"
+      ]
+    },
+    {
       "id": "hj-1797843506655",
       "title": "Lakat",
       "urduTitle": "",
