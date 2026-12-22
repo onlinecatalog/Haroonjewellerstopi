@@ -20,6 +20,29 @@ window.DEFAULT_JEWELLERY_CATALOG = {
   },
   "items": [
     {
+      "id": "hj-1797939510061",
+      "title": "Set",
+      "urduTitle": "",
+      "category": "Necklaces & Sets",
+      "featured": false,
+      "visible": true,
+      "image": "assets\/items\/jewel-1797939523137.jpg",
+      "badge": "",
+      "purity": "22K Gold",
+      "weight": "18.260",
+      "price": "Rate on WhatsApp",
+      "availability": "Made to Order",
+      "tags": [
+        "22K Gold",
+        "New Design"
+      ],
+      "description": "",
+      "highlights": [
+        "Pure 22K gold",
+        "Available on order & in showroom"
+      ]
+    },
+    {
       "id": "hj-1797935381593",
       "title": "Kantet",
       "urduTitle": "",
