@@ -20,6 +20,29 @@ window.DEFAULT_JEWELLERY_CATALOG = {
   },
   "items": [
     {
+      "id": "hj-1797949829145",
+      "title": "Kareey",
+      "urduTitle": "",
+      "category": "kareey",
+      "featured": false,
+      "visible": true,
+      "image": "assets\/items\/jewel-1797949858461.jpg",
+      "badge": "",
+      "purity": "22K Gold",
+      "weight": "28.00 gram",
+      "price": "Rate on WhatsApp",
+      "availability": "Made to Order",
+      "tags": [
+        "22K Gold",
+        "New Design"
+      ],
+      "description": "",
+      "highlights": [
+        "Pure 22K gold",
+        "Available on order & in showroom"
+      ]
+    },
+    {
       "id": "hj-1797949431806",
       "title": "Set",
       "urduTitle": "سیٹ کانٹے",
