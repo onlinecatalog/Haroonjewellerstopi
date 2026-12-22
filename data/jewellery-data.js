@@ -20,6 +20,29 @@ window.DEFAULT_JEWELLERY_CATALOG = {
   },
   "items": [
     {
+      "id": "hj-1797935167069",
+      "title": "Bali",
+      "urduTitle": "",
+      "category": "bali",
+      "featured": false,
+      "visible": true,
+      "image": "assets\/items\/jewel-1797935174299.jpg",
+      "badge": "",
+      "purity": "22K Gold",
+      "weight": "6.00 gram",
+      "price": "Rate on WhatsApp",
+      "availability": "Made to Order",
+      "tags": [
+        "21K Gold",
+        "New Design"
+      ],
+      "description": "",
+      "highlights": [
+        "Pure 21K gold",
+        "Available on order & in showroom"
+      ]
+    },
+    {
       "id": "hj-1797868763317",
       "title": "Ring",
       "urduTitle": "",
