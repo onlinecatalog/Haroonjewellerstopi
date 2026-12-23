@@ -20,6 +20,29 @@ window.DEFAULT_JEWELLERY_CATALOG = {
   },
   "items": [
     {
+      "id": "hj-1797993895164",
+      "title": "Set And Kantey",
+      "urduTitle": "",
+      "category": "Necklaces & Sets",
+      "featured": false,
+      "visible": true,
+      "image": "assets\/items\/jewel-1797993918216.jpg",
+      "badge": "",
+      "purity": "22K Gold",
+      "weight": "20.00 gram",
+      "price": "Rate on WhatsApp",
+      "availability": "In Stock",
+      "tags": [
+        "22K Gold",
+        "New Design"
+      ],
+      "description": "",
+      "highlights": [
+        "Pure 22K gold",
+        "Available on order & in showroom"
+      ]
+    },
+    {
       "id": "hj-1797993690743",
       "title": "سیلسلا",
       "urduTitle": "",
@@ -1004,30 +1027,6 @@ window.DEFAULT_JEWELLERY_CATALOG = {
       "highlights": [
         "Rich emerald stone centerpiece & drops",
         "Includes matching heavy earrings"
-      ]
-    },
-    {
-      "id": "hj-31",
-      "title": "Engraved V-Collar Gold Set",
-      "urduTitle": "کندہ کاری گولڈ سیٹ",
-      "category": "Necklaces & Sets",
-      "featured": false,
-      "visible": true,
-      "image": "assets\/items\/jewel_36_2577586512612953.jpg",
-      "badge": "Modern Collar",
-      "purity": "22K Gold",
-      "weight": "Inquire Weight",
-      "price": "Rate on WhatsApp",
-      "availability": "In Stock",
-      "tags": [
-        "V-Collar",
-        "Engraved",
-        "Necklace Set"
-      ],
-      "description": "V-shaped textured gold collar necklace with fanned drop fringes and matching earrings.",
-      "highlights": [
-        "Crisp chevron engraving",
-        "Includes matching drop earrings"
       ]
     },
     {
