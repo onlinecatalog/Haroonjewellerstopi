@@ -20,6 +20,29 @@ window.DEFAULT_JEWELLERY_CATALOG = {
   },
   "items": [
     {
+      "id": "hj-1798043033319",
+      "title": "لاکٹ",
+      "urduTitle": "",
+      "category": "lakat",
+      "featured": false,
+      "visible": true,
+      "image": "assets\/items\/jewel-1798043066289.jpg",
+      "badge": "",
+      "purity": "22K Gold",
+      "weight": "4.00 gram",
+      "price": "Rate on WhatsApp",
+      "availability": "Made to Order",
+      "tags": [
+        "22K Gold",
+        "New Design"
+      ],
+      "description": "",
+      "highlights": [
+        "Pure 22K gold",
+        "Available on order & in showroom"
+      ]
+    },
+    {
       "id": "hj-1797993895164",
       "title": "Set And Kantey",
       "urduTitle": "",
