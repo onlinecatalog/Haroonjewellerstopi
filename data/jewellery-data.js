@@ -15,7 +15,7 @@ window.DEFAULT_JEWELLERY_CATALOG = {
     "whatsappNumber": "923159099155",
     "whatsappGroup": "https:\/\/chat.whatsapp.com\/Kxf4zUa3bVg2aZnX3WHQ0H?s=cl&p=a&iam=2",
     "instagram": "@haroonjewellerstopi",
-    "address": "Raja Bazar, Karam Khan Market, Topi, Swabi",
+    "address": "نزد راجہ بازار کرم خان ٹوپی پاکستان",
     "addressUrdu": "راجہ بازار، کرم خان مارکیٹ، ٹوپی"
   },
   "items": [
