@@ -4,7 +4,7 @@
 window.DEFAULT_JEWELLERY_CATALOG = {
   "shop": {
     "name": "HAROON JEWELLERS TOPI",
-    "urduName": "ہارون جیولرز ٹوپی",
+    "urduName": "",
     "subtitle": "Pure Gold & Bridal Jewellery",
     "city": "TOPI",
     "badge": "Pure Gold • Trusted Craft",
