@@ -413,8 +413,8 @@ window.DEFAULT_JEWELLERY_CATALOG = {
     {
       "id": "hj-1797867887189",
       "title": "Bali",
-      "urduTitle": "بالی",
-      "category": "کان بالی",
+      "urduTitle": "بالئ",
+      "category": "کان بالئ",
       "featured": false,
       "visible": true,
       "image": "assets\/items\/jewel-1797867913118.jpg",
