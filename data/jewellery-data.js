@@ -20,6 +20,29 @@ window.DEFAULT_JEWELLERY_CATALOG = {
   },
   "items": [
     {
+      "id": "hj-1798123046243",
+      "title": "نتھ",
+      "urduTitle": "",
+      "category": "نتھ",
+      "featured": false,
+      "visible": true,
+      "image": "assets\/items\/jewel-1798123051378.jpg",
+      "badge": "",
+      "purity": "22K Gold",
+      "weight": "4 gram",
+      "price": "Rate on WhatsApp",
+      "availability": "In Stock",
+      "tags": [
+        "22K Gold",
+        "New Design"
+      ],
+      "description": "",
+      "highlights": [
+        "Pure 22K gold",
+        "Available on order & in showroom"
+      ]
+    },
+    {
       "id": "hj-1798122872909",
       "title": "بالئ",
       "urduTitle": "",
