@@ -20,6 +20,29 @@ window.DEFAULT_JEWELLERY_CATALOG = {
   },
   "items": [
     {
+      "id": "hj-1798123310492",
+      "title": "نوز رینگ",
+      "urduTitle": "",
+      "category": "نوز رینگ",
+      "featured": false,
+      "visible": true,
+      "image": "assets\/items\/jewel-1798123327447.jpg",
+      "badge": "",
+      "purity": "22K Gold",
+      "weight": "Inquire Weight",
+      "price": "Rate on WhatsApp",
+      "availability": "Made to Order",
+      "tags": [
+        "22K Gold",
+        "New Design"
+      ],
+      "description": "",
+      "highlights": [
+        "Pure 22K gold",
+        "Available on order & in showroom"
+      ]
+    },
+    {
       "id": "hj-1798123046243",
       "title": "نتھ",
       "urduTitle": "",
