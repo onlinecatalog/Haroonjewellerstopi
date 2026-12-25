@@ -20,6 +20,29 @@ window.DEFAULT_JEWELLERY_CATALOG = {
   },
   "items": [
     {
+      "id": "hj-1798167105241",
+      "title": "چین ڈیزائن",
+      "urduTitle": "",
+      "category": "چین ڈیزائن",
+      "featured": false,
+      "visible": true,
+      "image": "assets\/items\/jewel-1798167138154.jpg",
+      "badge": "",
+      "purity": "22K Gold",
+      "weight": "Inquire Weight",
+      "price": "Rate on WhatsApp",
+      "availability": "Made to Order",
+      "tags": [
+        "22K Gold",
+        "New Design"
+      ],
+      "description": "",
+      "highlights": [
+        "Pure 22K gold",
+        "Available on order & in showroom"
+      ]
+    },
+    {
       "id": "hj-1798166941592",
       "title": "کانٹے",
       "urduTitle": "",
