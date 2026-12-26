@@ -20,6 +20,29 @@ window.DEFAULT_JEWELLERY_CATALOG = {
   },
   "items": [
     {
+      "id": "hj-1798296766378",
+      "title": "جمھر",
+      "urduTitle": "جمھر",
+      "category": "جمھر",
+      "featured": false,
+      "visible": true,
+      "image": "assets\/items\/jewel-1798296856641.jpg",
+      "badge": "",
+      "purity": "22K Gold",
+      "weight": "12.00 gram",
+      "price": "Rate on WhatsApp",
+      "availability": "In Stock",
+      "tags": [
+        "22K Gold",
+        "New Design"
+      ],
+      "description": "",
+      "highlights": [
+        "Pure 22K gold",
+        "Available on order & in showroom"
+      ]
+    },
+    {
       "id": "hj-1798296660384",
       "title": "Har",
       "urduTitle": "",
