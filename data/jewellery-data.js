@@ -20,6 +20,29 @@ window.DEFAULT_JEWELLERY_CATALOG = {
   },
   "items": [
     {
+      "id": "hj-1798283572678",
+      "title": "Mala",
+      "urduTitle": "",
+      "category": "مالا سیٹ",
+      "featured": false,
+      "visible": true,
+      "image": "assets\/items\/jewel-1798283582478.jpg",
+      "badge": "",
+      "purity": "22K Gold",
+      "weight": "6.00 gram",
+      "price": "Rate on WhatsApp",
+      "availability": "Made to Order",
+      "tags": [
+        "22K Gold",
+        "New Design"
+      ],
+      "description": "",
+      "highlights": [
+        "Pure 22K gold",
+        "Available on order & in showroom"
+      ]
+    },
+    {
       "id": "hj-1798167279372",
       "title": "مالا سیٹ",
       "urduTitle": "",
