@@ -20,6 +20,29 @@ window.DEFAULT_JEWELLERY_CATALOG = {
   },
   "items": [
     {
+      "id": "hj-1798296528244",
+      "title": "Lakat",
+      "urduTitle": "lakat",
+      "category": "لاکٹ",
+      "featured": false,
+      "visible": true,
+      "image": "assets\/items\/jewel-1798296540224.jpg",
+      "badge": "",
+      "purity": "22K Gold",
+      "weight": "5.00 gram",
+      "price": "Rate on WhatsApp",
+      "availability": "Made to Order",
+      "tags": [
+        "22K Gold",
+        "New Design"
+      ],
+      "description": "",
+      "highlights": [
+        "Pure 22K gold",
+        "Available on order & in showroom"
+      ]
+    },
+    {
       "id": "hj-1798296254425",
       "title": "لاکٹ",
       "urduTitle": "لاکٹ",
