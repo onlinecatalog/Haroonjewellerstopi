@@ -39,13 +39,37 @@
         </div>
       </div>
 
-      <div class="showroom-frame">
-        <img id="shop-hero-img" src="assets/brand/2852589935112608.jpg" alt="Haroon Jewellers Showroom — Raja Bazar, Karam Khan Market, Topi" />
-        <div class="showroom-caption">
-          <span>Showroom • Raja Bazar, Topi</span>
-          <span id="shop-ig">@haroonjewellerstopi</span>
+      <section class="gold-rate-board" aria-label="Today's Gold Rate">
+        <div class="gold-rate-top">
+          <div class="gold-rate-heading">
+            <span class="gold-rate-badge">Today's Gold Rate</span>
+            <h2 class="gold-rate-title urdu-text">آج کا سونے کا ریٹ</h2>
+          </div>
+          <div class="gold-rate-note" id="gold-rate-note">24K Pure Gold • Per Tola (11.664g)</div>
         </div>
-      </div>
+
+        <div class="gold-rate-grid">
+          <div class="rate-box sell">
+            <div>
+              <div class="rate-label-en">Sell Price (فروخت)</div>
+              <div class="rate-label-ur urdu-text">سونا فروخت ریٹ</div>
+            </div>
+            <div class="rate-amount" id="gold-sell-rate">PKR 285,000</div>
+          </div>
+
+          <div class="rate-box buy">
+            <div>
+              <div class="rate-label-en">Buy Price (خرید)</div>
+              <div class="rate-label-ur urdu-text">سونا خرید ریٹ</div>
+            </div>
+            <div class="rate-amount" id="gold-buy-rate">PKR 280,000</div>
+          </div>
+        </div>
+
+        <div class="gold-rate-confirm urdu-text" id="gold-rate-confirm">
+          لین دین کنفرم کرنے کے لیے کال کر کے ریٹ کنفرم کر لیں
+        </div>
+      </section>
     </div>
   </header>
 
@@ -58,34 +82,6 @@
   </div>
 
   <main class="container">
-    <!-- BIG LIVE GOLD RATE BOARD -->
-    <section class="gold-rate-board" aria-label="Today's Gold Rate">
-      <div class="gold-rate-top">
-        <div class="gold-rate-heading">
-          <span class="gold-rate-badge">Today's Gold Rate</span>
-          <h2 class="gold-rate-title">آج کا سونے کا ریٹ</h2>
-        </div>
-        <div class="gold-rate-note" id="gold-rate-note">24K Pure Gold • Per Tola (11.664g)</div>
-      </div>
-
-      <div class="gold-rate-grid">
-        <div class="rate-box sell">
-          <div>
-            <div class="rate-label-en">Sell Price (فروخت)</div>
-            <div class="rate-label-ur urdu-text">سونا فروخت ریٹ</div>
-          </div>
-          <div class="rate-amount" id="gold-sell-rate">PKR 285,000</div>
-        </div>
-
-        <div class="rate-box buy">
-          <div>
-            <div class="rate-label-en">Buy Price (خرید)</div>
-            <div class="rate-label-ur urdu-text">سونا خرید ریٹ</div>
-          </div>
-          <div class="rate-amount" id="gold-buy-rate">PKR 280,000</div>
-        </div>
-      </div>
-    </section>
 
     <div class="toolbar">
       <div class="filter-tabs" id="filter-tabs" role="tablist" aria-label="Jewellery Categories"></div>
@@ -242,8 +238,9 @@
       document.getElementById('shop-urdu-tagline').textContent = shop.urduTagline || '';
       document.getElementById('shop-guarantee-en').textContent = shop.guaranteeEnglish || 'Always With Your Trust';
       document.getElementById('shop-guarantee-ur').textContent = shop.guaranteeUrdu || '';
-      if (shop.heroImage) {
-        document.getElementById('shop-hero-img').src = shop.heroImage;
+      const heroImgEl = document.getElementById('shop-hero-img');
+      if (heroImgEl && shop.heroImage) {
+        heroImgEl.src = shop.heroImage;
       }
       document.getElementById('gold-sell-rate').textContent = shop.goldSellRate || 'PKR 285,000';
       document.getElementById('gold-buy-rate').textContent = shop.goldBuyRate || 'PKR 280,000';
@@ -257,7 +254,10 @@
       document.getElementById('shop-address-short').textContent = '📍 ' + (shop.address || 'Raja Bazar, Karam Khan Market, Topi');
       document.getElementById('footer-address').textContent = shop.address || 'Raja Bazar, Karam Khan Market, Topi, Swabi';
       document.getElementById('footer-address-urdu').textContent = shop.addressUrdu || 'راجہ بازار، کرم خان مارکیٹ، ٹوپی';
-      document.getElementById('shop-ig').textContent = shop.instagram || '@haroonjewellerstopi';
+      const shopIgEl = document.getElementById('shop-ig');
+      if (shopIgEl) {
+        shopIgEl.textContent = shop.instagram || '@haroonjewellerstopi';
+      }
       document.getElementById('footer-ig').textContent = 'Instagram: ' + (shop.instagram || '@haroonjewellerstopi');
 
       document.getElementById('hero-wa-btn').href = 'https://wa.me/' + waDigits;
