@@ -24,13 +24,36 @@ window.DEFAULT_JEWELLERY_CATALOG = {
   },
   "items": [
     {
+      "id": "hj-1798353854921",
+      "title": "D Taps",
+      "urduTitle": "",
+      "category": "D ٹاپس",
+      "featured": false,
+      "visible": true,
+      "image": "assets\/items\/jewel-1798353862683.jpg",
+      "badge": "",
+      "purity": "22K Gold",
+      "weight": "2.6 gram",
+      "price": "Rate on WhatsApp",
+      "availability": "In Stock",
+      "tags": [
+        "22K Gold",
+        "New Design"
+      ],
+      "description": "",
+      "highlights": [
+        "Pure 22K gold",
+        "Available on order & in showroom"
+      ]
+    },
+    {
       "id": "hj-1798353502368",
       "title": "D Taps",
       "urduTitle": "",
       "category": "D ٹاپس",
       "featured": false,
       "visible": true,
-      "image": "assets\/items\/jewel-1798353545051.jpg",
+      "image": "assets\/items\/jewel-1798353726363.jpg",
       "badge": "",
       "purity": "22K Gold",
       "weight": "2.6 gram",
