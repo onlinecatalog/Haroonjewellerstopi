@@ -18,8 +18,8 @@ window.DEFAULT_JEWELLERY_CATALOG = {
     "address": "نزد راجہ بازار کرم خان ٹوپی پاکستان",
     "addressUrdu": "راجہ بازار، کرم خان مارکیٹ، ٹوپی",
     "heroImage": "assets\/brand\/2852589935112608.jpg",
-    "goldSellRate": "PKR 395000",
-    "goldBuyRate": "PKR 393000",
+    "goldSellRate": "PKR 394500",
+    "goldBuyRate": "PKR 391500",
     "goldRateNote": "24K Pure Gold • Per Tola (11.664g)"
   },
   "items": [
