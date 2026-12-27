@@ -9,6 +9,97 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Noto+Nastaliq+Urdu:wght@400;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* Compact Gold Rate Hero Card (scoped fallback so index.html works standalone too) */
+    .hero-inner .gold-rate-board {
+      margin-top: 0;
+      width: 100%;
+      max-width: 100%;
+      min-width: 0;
+      background: rgba(13, 28, 23, 0.78);
+      border: 2px solid #e6c368;
+      border-radius: 18px;
+      padding: 12px 14px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+    }
+
+    .hero-inner .gold-rate-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px 10px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+
+    .hero-inner .gold-rate-heading {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .hero-inner .gold-rate-badge {
+      font-size: 10px;
+      padding: 3px 9px;
+    }
+
+    .hero-inner .gold-rate-title {
+      font-size: clamp(1rem, 2.2vw, 1.25rem);
+      line-height: 1.45;
+      margin: 0;
+    }
+
+    .hero-inner .gold-rate-note {
+      font-size: 11px;
+      padding: 3px 9px;
+    }
+
+    .hero-inner .gold-rate-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .hero-inner .rate-box {
+      padding: 9px 11px;
+      border-radius: 13px;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+      gap: 3px;
+      min-width: 0;
+    }
+
+    .hero-inner .rate-label-en {
+      font-size: 10px;
+      letter-spacing: 0.5px;
+    }
+
+    .hero-inner .rate-label-ur {
+      font-size: 12px;
+      line-height: 1.5;
+    }
+
+    .hero-inner .rate-amount {
+      font-size: clamp(1.02rem, 3.8vw, 1.5rem);
+      line-height: 1.15;
+      white-space: nowrap;
+    }
+
+    .hero-inner .gold-rate-confirm {
+      margin-top: 8px;
+      background: rgba(230, 195, 104, 0.12);
+      border: 1px solid rgba(230, 195, 104, 0.45);
+      border-radius: 10px;
+      padding: 5px 10px;
+      text-align: center;
+      font-size: clamp(0.84rem, 2.8vw, 0.98rem);
+      font-weight: 700;
+      line-height: 1.7;
+      color: #fde68a;
+    }
+  </style>
 </head>
 <body>
   <header class="hero">
