@@ -16,7 +16,11 @@ window.DEFAULT_JEWELLERY_CATALOG = {
     "whatsappGroup": "https:\/\/chat.whatsapp.com\/Kxf4zUa3bVg2aZnX3WHQ0H?s=cl&p=a&iam=2",
     "instagram": "@haroonjewellerstopi",
     "address": "نزد راجہ بازار کرم خان ٹوپی پاکستان",
-    "addressUrdu": "راجہ بازار، کرم خان مارکیٹ، ٹوپی"
+    "addressUrdu": "راجہ بازار، کرم خان مارکیٹ، ٹوپی",
+    "heroImage": "assets\/brand\/2852589935112608.jpg",
+    "goldSellRate": "PKR 395000",
+    "goldBuyRate": "PKR 393000",
+    "goldRateNote": "24K Pure Gold • Per Tola (11.664g)"
   },
   "items": [
     {
