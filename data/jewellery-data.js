@@ -1231,7 +1231,7 @@ window.DEFAULT_JEWELLERY_CATALOG = {
       "id": "hj-15",
       "title": "Heavy Filigree Gold Kangans (70g)",
       "urduTitle": "بھاری جالی گولڈ کنگن",
-      "category": "Bangles & Bracelets",
+      "category": "کڑے چوڑی",
       "featured": false,
       "visible": true,
       "image": "assets\/items\/jewel_17_2636583893379881.jpg",
@@ -1239,7 +1239,7 @@ window.DEFAULT_JEWELLERY_CATALOG = {
       "purity": "22K Gold",
       "weight": "70.00 gram",
       "price": "Rate on WhatsApp",
-      "availability": "In Stock",
+      "availability": "Made to Order",
       "tags": [
         "Kangan",
         "Bangles",
