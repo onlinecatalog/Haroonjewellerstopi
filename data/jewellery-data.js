@@ -24,6 +24,23 @@ window.DEFAULT_JEWELLERY_CATALOG = {
   },
   "items": [
     {
+      "id": "hj-1798472765036",
+      "title": "مالا",
+      "urduTitle": "",
+      "category": "مالا سیٹ",
+      "featured": false,
+      "visible": true,
+      "image": "assets\/items\/jewel-1798472768415.jpg",
+      "badge": "",
+      "purity": "21K Gold",
+      "weight": "11.5 gram",
+      "price": "Rate on WhatsApp",
+      "availability": "In Stock",
+      "tags": [],
+      "description": "",
+      "highlights": []
+    },
+    {
       "id": "hj-1798471947865",
       "title": "Braslet",
       "urduTitle": "",
