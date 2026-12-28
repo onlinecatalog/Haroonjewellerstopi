@@ -20,7 +20,7 @@ window.DEFAULT_JEWELLERY_CATALOG = {
     "heroImage": "assets\/brand\/2852589935112608.jpg",
     "goldSellRate": "PKR 393000",
     "goldBuyRate": "PKR 390000",
-    "goldRateNote": "24K Pure Gold • Per Tola (11.664g)"
+    "goldRateNote": "24K Gold • Tola (11.664g)"
   },
   "items": [
     {
