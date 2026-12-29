@@ -24,6 +24,29 @@ window.DEFAULT_JEWELLERY_CATALOG = {
   },
   "items": [
     {
+      "id": "hj-1798568323260",
+      "title": "گولڈ",
+      "urduTitle": "",
+      "category": "گلا سیٹ",
+      "featured": false,
+      "visible": true,
+      "image": "assets\/items\/jewel-1798568330495.jpg",
+      "badge": "",
+      "purity": "22K Gold",
+      "weight": "20.00 gram",
+      "price": "Rate on WhatsApp",
+      "availability": "Made to Order",
+      "tags": [
+        "22K Gold",
+        "New Design"
+      ],
+      "description": "سیٹ اور کانٹے",
+      "highlights": [
+        "Pure 22K gold",
+        "Available on order & in showroom"
+      ]
+    },
+    {
       "id": "hj-1798568178818",
       "title": "Set",
       "urduTitle": "",
