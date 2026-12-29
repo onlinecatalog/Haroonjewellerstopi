@@ -26,7 +26,7 @@
     .hero-inner .gold-rate-top {
       display: flex;
       align-items: center;
-      justify-content: space-between;
+      justify-content: center;
       gap: 6px 10px;
       flex-wrap: wrap;
       margin-bottom: 10px;
@@ -35,24 +35,16 @@
     .hero-inner .gold-rate-heading {
       display: flex;
       align-items: center;
+      justify-content: center;
       gap: 8px;
       flex-wrap: wrap;
     }
 
-    .hero-inner .gold-rate-badge {
-      font-size: 10px;
-      padding: 3px 9px;
-    }
-
     .hero-inner .gold-rate-title {
-      font-size: clamp(1rem, 2.2vw, 1.25rem);
-      line-height: 1.45;
+      font-size: clamp(1.1rem, 2.5vw, 1.35rem);
+      line-height: 1.5;
       margin: 0;
-    }
-
-    .hero-inner .gold-rate-note {
-      font-size: 11px;
-      padding: 3px 9px;
+      text-align: center;
     }
 
     .hero-inner .gold-rate-grid {
@@ -112,11 +104,6 @@
         <h1 class="brand-title" id="shop-name">HAROON JEWELLERS</h1>
         <div class="brand-urdu urdu-text" id="shop-urdu-name">ہارون جویلرز ٹوپی</div>
 
-        <div class="hero-meta">
-          <span class="hero-loc-chip" id="shop-address-short">📍 Raja Bazar, Karam Khan Market, Topi</span>
-          <span class="hero-loc-chip" id="shop-badge">Pure Gold • Trusted Craft</span>
-        </div>
-
         <div class="hero-actions">
           <a id="hero-wa-btn" class="btn-gold-solid" href="https://wa.me/923159099155" target="_blank" rel="noopener noreferrer">
             WhatsApp: 0315-9099155
@@ -133,10 +120,8 @@
       <section class="gold-rate-board" aria-label="Today's Gold Rate">
         <div class="gold-rate-top">
           <div class="gold-rate-heading">
-            <span class="gold-rate-badge">Today's Gold Rate</span>
             <h2 class="gold-rate-title urdu-text">آج کا سونے کا ریٹ</h2>
           </div>
-          <div class="gold-rate-note" id="gold-rate-note">24K Pure Gold • Per Tola (11.664g)</div>
         </div>
 
         <div class="gold-rate-grid">
@@ -325,7 +310,10 @@
       document.getElementById('shop-name').textContent = shop.name || 'HAROON JEWELLERS';
       document.getElementById('shop-urdu-name').textContent = shop.urduName || 'ہارون جویلرز ٹوپی';
       document.getElementById('shop-subtitle').textContent = shop.subtitle || 'Pure Gold & Bridal Jewellery';
-      document.getElementById('shop-badge').textContent = shop.badge || 'Pure Gold • Trusted Craft';
+      const shopBadgeEl = document.getElementById('shop-badge');
+      if (shopBadgeEl) {
+        shopBadgeEl.textContent = shop.badge || 'Pure Gold • Trusted Craft';
+      }
       document.getElementById('shop-urdu-tagline').textContent = shop.urduTagline || '';
       document.getElementById('shop-guarantee-en').textContent = shop.guaranteeEnglish || 'Always With Your Trust';
       document.getElementById('shop-guarantee-ur').textContent = shop.guaranteeUrdu || '';
@@ -335,14 +323,20 @@
       }
       document.getElementById('gold-sell-rate').textContent = shop.goldSellRate || 'PKR 285,000';
       document.getElementById('gold-buy-rate').textContent = shop.goldBuyRate || 'PKR 280,000';
-      document.getElementById('gold-rate-note').textContent = shop.goldRateNote || '24K Pure Gold • Per Tola (11.664g)';
+      const goldNoteEl = document.getElementById('gold-rate-note');
+      if (goldNoteEl) {
+        goldNoteEl.textContent = shop.goldRateNote || '24K Pure Gold • Per Tola (11.664g)';
+      }
 
       const phone = shop.phone || '0315-9099155';
       const phoneDigits = phone.replace(/[^0-9]/g, '');
       const waDigits = (shop.whatsappNumber || '923159099155').replace(/[^0-9]/g, '');
       const groupUrl = shop.whatsappGroup || 'https://chat.whatsapp.com/Fv3sSDglR6y9eg46laFLc6';
 
-      document.getElementById('shop-address-short').textContent = '📍 ' + (shop.address || 'Raja Bazar, Karam Khan Market, Topi');
+      const addrShortEl = document.getElementById('shop-address-short');
+      if (addrShortEl) {
+        addrShortEl.textContent = '📍 ' + (shop.address || 'Raja Bazar, Karam Khan Market, Topi');
+      }
       document.getElementById('footer-address').textContent = shop.address || 'Raja Bazar, Karam Khan Market, Topi, Swabi';
       document.getElementById('footer-address-urdu').textContent = shop.addressUrdu || 'راجہ بازار، کرم خان مارکیٹ، ٹوپی';
       const shopIgEl = document.getElementById('shop-ig');
