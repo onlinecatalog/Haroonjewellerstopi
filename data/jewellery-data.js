@@ -24,6 +24,29 @@ window.DEFAULT_JEWELLERY_CATALOG = {
   },
   "items": [
     {
+      "id": "hj-1798660567752",
+      "title": "Mote Set",
+      "urduTitle": "",
+      "category": "موتی سیٹ",
+      "featured": false,
+      "visible": true,
+      "image": "assets\/items\/jewel_03_2863032820734986.jpg",
+      "badge": "",
+      "purity": "22K Gold",
+      "weight": "15.00 gram",
+      "price": "Rate on WhatsApp",
+      "availability": "In Stock",
+      "tags": [
+        "22K Gold",
+        "New Design"
+      ],
+      "description": "",
+      "highlights": [
+        "Pure 22K gold",
+        "Available on order & in showroom"
+      ]
+    },
+    {
       "id": "hj-1798618333799",
       "title": "Lakat",
       "urduTitle": "",
