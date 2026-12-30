@@ -30,7 +30,7 @@ window.DEFAULT_JEWELLERY_CATALOG = {
       "category": "موتی سیٹ",
       "featured": false,
       "visible": true,
-      "image": "assets\/items\/jewel_03_2863032820734986.jpg",
+      "image": "assets\/items\/jewel-1798660787950.jpg",
       "badge": "",
       "purity": "22K Gold",
       "weight": "15.00 gram",
