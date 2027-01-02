@@ -24,6 +24,29 @@ window.DEFAULT_JEWELLERY_CATALOG = {
   },
   "items": [
     {
+      "id": "hj-1798902440502",
+      "title": "Jumka",
+      "urduTitle": "",
+      "category": "کان جمھکے",
+      "featured": false,
+      "visible": true,
+      "image": "assets\/items\/jewel-1798902443344.jpg",
+      "badge": "",
+      "purity": "22K Gold",
+      "weight": "7.00 gram",
+      "price": "Rate on WhatsApp",
+      "availability": "In Stock",
+      "tags": [
+        "22K Gold",
+        "New Design"
+      ],
+      "description": "",
+      "highlights": [
+        "Pure 22K gold",
+        "Available on order & in showroom"
+      ]
+    },
+    {
       "id": "hj-1798902365046",
       "title": "Kantey",
       "urduTitle": "",
