@@ -24,6 +24,29 @@ window.DEFAULT_JEWELLERY_CATALOG = {
   },
   "items": [
     {
+      "id": "hj-1798902670585",
+      "title": "Angotey",
+      "urduTitle": "",
+      "category": "انگھوٹھی",
+      "featured": false,
+      "visible": true,
+      "image": "assets\/items\/jewel-1798902674755.jpg",
+      "badge": "",
+      "purity": "22K Gold",
+      "weight": "1.5 gram",
+      "price": "Rate on WhatsApp",
+      "availability": "In Stock",
+      "tags": [
+        "22K Gold",
+        "New Design"
+      ],
+      "description": "",
+      "highlights": [
+        "Pure 22K gold",
+        "Available on order & in showroom"
+      ]
+    },
+    {
       "id": "hj-1798902523405",
       "title": "Kantey",
       "urduTitle": "",
