@@ -24,6 +24,29 @@ window.DEFAULT_JEWELLERY_CATALOG = {
   },
   "items": [
     {
+      "id": "hj-1798902049671",
+      "title": "Kantey",
+      "urduTitle": "",
+      "category": "کانٹے",
+      "featured": false,
+      "visible": true,
+      "image": "assets\/items\/jewel-1798902053345.jpg",
+      "badge": "",
+      "purity": "22K Gold",
+      "weight": "5.00 gram",
+      "price": "Rate on WhatsApp",
+      "availability": "In Stock",
+      "tags": [
+        "22K Gold",
+        "New Design"
+      ],
+      "description": "",
+      "highlights": [
+        "Pure 22K gold",
+        "Available on order & in showroom"
+      ]
+    },
+    {
       "id": "hj-1798901859728",
       "title": "Kantey",
       "urduTitle": "",
